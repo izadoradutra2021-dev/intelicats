@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-pixel: 'Silkscreen', monospace;
+    --font-retro: 'VT323', monospace;
+    --font-mono: 'Space Mono', monospace;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+}
+
+.font-pixel {
+  font-family: var(--font-pixel);
+}
+
+.font-retro {
+  font-family: var(--font-retro);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+.font-sans {
+  font-family: var(--font-sans);
+}
+
+/* Y2K Windows-Style 3D Bevels (Lilac theme) */
+.y2k-window-box {
+  background-color: #ebdffc;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #4a2870;
+  border-bottom: 2px solid #4a2870;
+  box-shadow: 2px 2px 0px rgba(45, 17, 77, 0.45);
+}
+
+.y2k-bevel-raised {
+  background-color: #e5d7f7;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #582f80;
+  border-bottom: 2px solid #582f80;
+}
+
+.y2k-bevel-sunken {
+  background-color: #f7f3fd;
+  border-top: 2px solid #582f80;
+  border-left: 2px solid #582f80;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+}
+
+.y2k-bevel-pressed {
+  border-top: 2px solid #4a2870 !important;
+  border-left: 2px solid #4a2870 !important;
+  border-right: 2px solid #ffffff !important;
+  border-bottom: 2px solid #ffffff !important;
+}
+
+.y2k-button {
+  background: linear-gradient(180deg, #f5edff 0%, #dfccf7 100%);
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #53297a;
+  border-bottom: 2px solid #53297a;
+  color: #3b1464;
+  font-weight: 600;
+  transition: all 0.05s ease;
+  user-select: none;
+}
+
+.y2k-button:hover:not(:disabled) {
+  background: linear-gradient(180deg, #fbf7ff 0%, #e8d7fc 100%);
+}
+
+.y2k-button:active:not(:disabled) {
+  border-top: 2px solid #53297a;
+  border-left: 2px solid #53297a;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+  transform: translate(1px, 1px);
+}
+
+.y2k-titlebar {
+  background: linear-gradient(90deg, #7433ab 0%, #9a4cd8 50%, #c48df0 100%);
+  color: #ffffff;
+  text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.4);
+}
+
+.y2k-titlebar-inactive {
+  background: linear-gradient(90deg, #87789c 0%, #a89bb8 100%);
+  color: #d8d0e3;
+}
+
+/* CRT Scanline Shader Filter */
+.crt-scanlines {
+  background: linear-gradient(
+    rgba(18, 16, 26, 0) 50%,
+    rgba(0, 0, 0, 0.15) 50%
+  );
+  background-size: 100% 4px;
+  pointer-events: none;
+}
+
+/* Retro Lilac Scrollbar */
+::-webkit-scrollbar {
+  width: 14px;
+  height: 14px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1e9fa;
+  border-top: 1px solid #754d9b;
+  border-left: 1px solid #754d9b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d4bee8;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #53297a;
+  border-bottom: 2px solid #53297a;
+}
+
+::-webkit-scrollbar-thumb:active {
+  background: #c3a6de;
+  border-top: 2px solid #53297a;
+  border-left: 2px solid #53297a;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+}

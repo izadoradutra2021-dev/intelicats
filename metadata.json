@@ -1,0 +1,6 @@
+{
+  "name": "LilacOS - Y2K Study Station",
+  "description": "Plataforma de estudos retro estilo Y2K em tons lilás com Pomodoro, reprodutor Lo-Fi vintage, notas, flashcards, gerenciador de tarefas e ambiente desktop nostálgico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
